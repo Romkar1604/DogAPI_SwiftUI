@@ -11,7 +11,7 @@ import SwiftUI
 struct DogAPI_SwiftUIApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            BreedsView()
         }
     }
 }

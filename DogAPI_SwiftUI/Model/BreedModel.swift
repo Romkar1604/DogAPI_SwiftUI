@@ -11,7 +11,6 @@ struct BreedModel: Identifiable, Hashable {
     let breed: String
     let subBreed: String?
     
-    // Stable ID for SwiftUI Lists
     var id: String {
         if let subBreed = subBreed {
             return "\(breed)-\(subBreed)"

@@ -6,8 +6,6 @@
 //
 
 
-// BreedImageViewModel.swift
-
 import Foundation
 internal import Combine
 

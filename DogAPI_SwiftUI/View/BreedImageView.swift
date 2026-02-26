@@ -6,8 +6,6 @@
 //
 
 
-// BreedImageView.swift
-
 import SwiftUI
 
 struct BreedImageView: View {
@@ -64,16 +62,6 @@ struct BreedImageView: View {
         .task {
             await viewModel.loadImage(breed: breedModel.breed,
                                       subBreed: breedModel.subBreed)
-        }
-    }
-}
-
-struct BreedImageView_Previews: PreviewProvider {
-    static var previews: some View {
-        NavigationStack {
-            BreedImageView(
-                breedModel: BreedModel(breed: "pug", subBreed: nil)
-            )
         }
     }
 }

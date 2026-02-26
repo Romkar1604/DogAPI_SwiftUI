@@ -5,9 +5,6 @@
 //  Created by Omkar Ranawade on 2/23/26.
 //
 
-
-// BreedsView.swift
-
 import SwiftUI
 
 struct BreedsView: View {
@@ -38,8 +35,6 @@ struct BreedsView: View {
     }
 }
 
-struct BreedsView_Previews: PreviewProvider {
-    static var previews: some View {
-        BreedsView()
-    }
+#Preview {
+    BreedsView()
 }

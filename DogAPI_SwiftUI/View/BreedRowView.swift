@@ -5,9 +5,6 @@
 //  Created by Omkar Ranawade on 2/23/26.
 //
 
-
-// BreedRowView.swift
-
 import SwiftUI
 
 struct BreedRowView: View {
@@ -28,15 +25,5 @@ struct BreedRowView: View {
             }
         }
         .padding(.vertical, 8)
-    }
-}
-
-struct BreedRowView_Previews: PreviewProvider {
-    static var previews: some View {
-        ZStack {
-            Color.black
-            BreedRowView(model: BreedModel(breed: "hound", subBreed: "afghan"))
-        }
-        .previewLayout(.sizeThatFits)
     }
 }
